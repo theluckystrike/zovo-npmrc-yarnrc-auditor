@@ -1,0 +1,288 @@
+{
+  "name": "zovo-npmrc-yarnrc-auditor",
+  "displayName": "NPMRC & Yarnrc Auditor",
+  "description": "Inspect .npmrc, .yarnrc.yml, .yarnrc, pnpm-workspace.yaml and .nvmrc offline in VS Code: plaintext auth tokens, SSL disables, HTTP registries and supply-chain checks.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/zovo-npmrc-yarnrc-auditor"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/zovo-npmrc-yarnrc-auditor/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/zovo-npmrc-yarnrc-auditor#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "npmrc",
+    "yarnrc",
+    "pnpm",
+    "npm",
+    "yarn",
+    "supply-chain",
+    "security",
+    "audit",
+    "offline"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-npmrcyarnrc.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-npmrcyarnrc.viewer",
+        "displayName": "NPMRC & Yarnrc Auditor",
+        "selector": [
+          { "filenamePattern": ".npmrc" },
+          { "filenamePattern": ".yarnrc.yml" },
+          { "filenamePattern": ".yarnrc" },
+          { "filenamePattern": "pnpm-workspace.yaml" },
+          { "filenamePattern": "pnpm-workspace.yml" },
+          { "filenamePattern": ".nvmrc" }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoNpmrcYarnrc.openWith",
+        "title": "Open in NPMRC & Yarnrc Auditor",
+        "category": "NPMRC & Yarnrc Auditor",
+        "icon": "$(settings-gear)"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.openSample",
+        "title": "Open the Sample NPMRC Config",
+        "category": "NPMRC & Yarnrc Auditor"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.openWalkthrough",
+        "title": "Get Started",
+        "category": "NPMRC & Yarnrc Auditor"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "NPMRC & Yarnrc Auditor"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.supportDeveloper",
+        "title": "Support the developer",
+        "category": "NPMRC & Yarnrc Auditor"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.auditNpmrcYarnrc",
+        "title": "Audit NPMRC & Yarnrc config (Pro, 1 free try)",
+        "category": "NPMRC & Yarnrc Auditor"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.diffNpmrcYarnrc",
+        "title": "Compare two NPMRC configs (Pro, 1 free try)",
+        "category": "NPMRC & Yarnrc Auditor"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.exportNpmrcInventory",
+        "title": "Export NPMRC config report (Pro, 1 free try)",
+        "category": "NPMRC & Yarnrc Auditor"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.zovoPro.auditNpmrcYarnrc",
+        "title": "Zovo Pro: Audit NPMRC & Yarnrc config"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.zovoPro.diffNpmrcYarnrc",
+        "title": "Zovo Pro: Compare two NPMRC configs"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.zovoPro.exportNpmrcInventory",
+        "title": "Zovo Pro: Export NPMRC config report"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.zovoTitle.auditNpmrcYarnrc",
+        "title": "Zovo Pro: Audit NPMRC & Yarnrc config"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.zovoTitle.diffNpmrcYarnrc",
+        "title": "Zovo Pro: Compare two NPMRC configs"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.zovoTitle.exportNpmrcInventory",
+        "title": "Zovo Pro: Export NPMRC config report"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoNpmrcYarnrc.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoNpmrcYarnrc.zovoTitle.auditNpmrcYarnrc",
+          "when": "activeCustomEditorId == 'zovo-npmrcyarnrc.viewer' && config.zovoNpmrcYarnrc.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoNpmrcYarnrc.zovoTitle.diffNpmrcYarnrc",
+          "when": "activeCustomEditorId == 'zovo-npmrcyarnrc.viewer' && config.zovoNpmrcYarnrc.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoNpmrcYarnrc.zovoTitle.exportNpmrcInventory",
+          "when": "activeCustomEditorId == 'zovo-npmrcyarnrc.viewer' && config.zovoNpmrcYarnrc.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoNpmrcYarnrc.openWith",
+          "when": "resourceFilename =~ /^(\\.npmrc|\\.yarnrc(\\.yml)?|pnpm-workspace\\.ya?ml|\\.nvmrc)$/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoNpmrcYarnrc.zovoPro.auditNpmrcYarnrc",
+          "when": "resourceFilename =~ /^(\\.npmrc|\\.yarnrc(\\.yml)?|pnpm-workspace\\.ya?ml|\\.nvmrc)$/i && !explorerResourceIsFolder && config.zovoNpmrcYarnrc.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoNpmrcYarnrc.zovoPro.diffNpmrcYarnrc",
+          "when": "resourceFilename =~ /^(\\.npmrc|\\.yarnrc(\\.yml)?|pnpm-workspace\\.ya?ml|\\.nvmrc)$/i && !explorerResourceIsFolder && config.zovoNpmrcYarnrc.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoNpmrcYarnrc.zovoPro.exportNpmrcInventory",
+          "when": "resourceFilename =~ /^(\\.npmrc|\\.yarnrc(\\.yml)?|pnpm-workspace\\.ya?ml|\\.nvmrc)$/i && !explorerResourceIsFolder && config.zovoNpmrcYarnrc.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        { "command": "zovoNpmrcYarnrc.auditNpmrcYarnrc", "when": "config.zovoNpmrcYarnrc.showProTools" },
+        { "command": "zovoNpmrcYarnrc.diffNpmrcYarnrc", "when": "config.zovoNpmrcYarnrc.showProTools" },
+        { "command": "zovoNpmrcYarnrc.exportNpmrcInventory", "when": "config.zovoNpmrcYarnrc.showProTools" },
+        { "command": "zovoNpmrcYarnrc.zovoPro.auditNpmrcYarnrc", "when": "false" },
+        { "command": "zovoNpmrcYarnrc.zovoPro.diffNpmrcYarnrc", "when": "false" },
+        { "command": "zovoNpmrcYarnrc.zovoPro.exportNpmrcInventory", "when": "false" },
+        { "command": "zovoNpmrcYarnrc.zovoTitle.auditNpmrcYarnrc", "when": "false" },
+        { "command": "zovoNpmrcYarnrc.zovoTitle.diffNpmrcYarnrc", "when": "false" },
+        { "command": "zovoNpmrcYarnrc.zovoTitle.exportNpmrcInventory", "when": "false" }
+      ]
+    },
+    "configuration": {
+      "title": "NPMRC & Yarnrc Auditor",
+      "properties": {
+        "zovoNpmrcYarnrc.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "Node registry and workspace config files up to this size open in NPMRC & Yarnrc Auditor."
+        },
+        "zovoNpmrcYarnrc.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed registries, scopes, settings and findings shown on one page."
+        },
+        "zovoNpmrcYarnrc.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (config audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoNpmrcYarnrc.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 Node registry config files open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoNpmrcYarnrc.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.npmrcyarnrc.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoNpmrcYarnrc.start",
+        "title": "Get started with NPMRC & Yarnrc Auditor",
+        "description": "Inspect .npmrc, .yarnrc.yml, .yarnrc, pnpm-workspace.yaml and .nvmrc offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Node registry config",
+            "description": "Click any .npmrc, .yarnrc.yml, pnpm-workspace.yaml or .nvmrc file in the Explorer, or run Open in NPMRC & Yarnrc Auditor.\n[Open the sample NPMRC config](command:zovoNpmrcYarnrc.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "An .npmrc file open in the viewer showing scoped registries, auth token checks, SSL posture and supply-chain findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoNpmrcYarnrc.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}
